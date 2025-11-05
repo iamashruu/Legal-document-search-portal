@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+/* Custom Scrollbar Design */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background: #14b8a6;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #0d9488;
+}
+::-webkit-scrollbar-track {
+  background: #2d4c72;
+}
+::-webkit-scrollbar-track:hover {
+  background: #355279;
+}
+
+/* small fading animation */
+.fade-in {
+  animation: fadeIn 0.4s ease-in forwards;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
